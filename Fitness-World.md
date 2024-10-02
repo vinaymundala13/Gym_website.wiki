@@ -10,6 +10,7 @@ The gym website serves as a comprehensive platform for individuals interested in
 ***
 # Purchase plans
 ![Screenshot 2024-10-02 125709](https://github.com/user-attachments/assets/1dbfae08-ed56-4911-a742-626f669a16d3)
+"The Purchase Plans feature enables users to acquire workout plans tailored to their interests and availability."
 ***
 # Contact details
 "In the Contact Details section, individuals wishing to reach out can easily send a message to the admin by providing their name, email address, and the content of their message."
